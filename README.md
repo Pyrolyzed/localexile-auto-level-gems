@@ -21,3 +21,8 @@ a 0x02ca ruleset action (row 0xf5) right before the game handles the click. The 
 1. With LocalExile closed: `core-patch\install-core-patches.ps1` (adds `GameEvents.GemLevelUpClicked`).
 2. `.\build.ps1`, then Waypoint → Install from folder → `out\autolevelgems`.
 3. Restart the game (client halves load at startup).
+
+## License
+
+Public domain, under the [Unlicense](LICENSE), except `core-patch/*.patch`: they change LocalExile's source, so they
+stay under LocalExile's GPL-2.0 license.
