@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "mods": [
+    { "id": "autolevelgems", "name": "Auto-Level Gems", "description": "Shift+click a gem's level-up arrow and that gem levels up by itself from then on, whenever it is ready. Locking the gem (right-click the arrow) stops it. Needs LocalExile with its core patch (core-patch/) and the client half (LECE).", "author": "Pyrolyzed", "version": "1.0.0", "compatibleClientVersions": ["0.8.0-main.202612131827"], "kind": "feature", "type": "script", "path": "mods/autolevelgems", "depends": ["Game"], "leagues": "all", "settings": false }
+  ]
+}
